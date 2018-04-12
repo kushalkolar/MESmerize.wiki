@@ -1,6 +1,4 @@
-# Overview
-
-To get started we recommend following the tutorial using the example datasets included in /examples. We include image sequences acquired from a Femtonics __________ microscope and standard tiff files of image sequences from a simple epifluorescent microscope along with corresponding CSV's containing stimulus information.
+To get started we recommend following the tutorial (not yet available) using the example datasets included in /examples. We include image sequences acquired from a Femtonics __________ microscope and standard tiff files of image sequences from a simple epifluorescent microscope along with corresponding CSV's containing stimulus information.
 
 ### Creating a new Mesmerize Project
 
