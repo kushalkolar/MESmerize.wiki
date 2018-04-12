@@ -1,5 +1,3 @@
-# Installation
-
 At the moment the best way to use Mesmerize is to download the source and run the application within an Anaconda environment. There are plans to release a binary distributable in the future. A modified form of pyqtgraph is included as a sub-package of Mesmerize. It will not work with the standard pyqtgraph available on github or via pip. Mesmerize provides a front-end GUI for performing motion correction using the CaImAn toolbox. If you would like to use the Mesmerize front-end for motion correction we recommend using our fork of the toolbox (basically a snapshot of the toolbox from January 2018) since Mesmerize has been tested to work with it. https://github.com/kushalkolar/CaImAn
 Mesmerize merely spawns a process which performs the motion-correction part of the pipeline provided by CaImAn. You may modify the motion correction module as you wish under /MesmerizeCore/caimanMotionCorrect.py. This module is basically just from their demo pipeline. Refer to their documentation for more details. https://github.com/flatironinstitute/CaImAn
   
